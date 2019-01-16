@@ -10,7 +10,7 @@ This mode allows you to choose a folder to corrupt instead of individual files. 
 This tab also has the output log. Here the program prints its status and error messages if they occur. When you submit an issue to the Issues section, include all of the log's contents. You can copy the contents of the log by pressing the Copy Log button.
 
 ## Corruption Settings
-[Screenshot of the second tab](https://i.imgur.com/cFX0zfk.png)
+![Screenshot of the second tab](https://i.imgur.com/cFX0zfk.png)
 
 This tab contains all the settings you can use to customize how CrossCorrupt modifies your files. You can find specific information about how each of the settings works on the Corruption Settings wiki page. In Folder Corruption mode, CrossCorrupt will apply these settings to each file inside the folder that satisfies the criteria specified in the Folder Corruption Settings section. 
 
