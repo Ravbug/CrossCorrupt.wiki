@@ -3,7 +3,7 @@
 
 The first page allows you to set the file (or folder) to corrupt, and where to write the new file. 
 **Select Individual Files**
-Using this mode, you can specify a set of files to corrupt. You may select as many files as you want. If you set the output folder to the same folder that the original files are in, CrossCorrupt **will** overwrite your original files! Make sure you have backups! 
+Using this mode, you can specify a set of files to corrupt. You may select as many files as you want. If you set the output folder to the same folder that the original files are in, CrossCorrupt **will** overwrite your original files! Make sure you have backups!    
 **Select Folders**
 This mode allows you to choose a folder to corrupt instead of individual files. CrossCorrupt will then corrupt every file inside the folder, and any file inside subfolders. You can customize which files to corrupt on the second tab (see below). CrossCorrupt will not overwrite your original folder. You must specify a different directory to write the new folder. This is because CrossCorrupt makes a copy of the folder. Non corrupted files will be included in the copy.
 
